@@ -1,0 +1,10 @@
+google-adk
+google-genai
+google-generativeai
+
+streamlit
+nest-asyncio
+
+TTS
+
+python-dotenv
